@@ -1,0 +1,451 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 54;
+	objects = {
+
+		/* Project configuration */
+		77E7E78B05578758626744DCDF5700 /* ROOT */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 53A5872133411A21D80BF7879EB5F2 /* Build configuration list for PBXProject "TylerClock" */;
+			"compatibilityVersion" = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base, zh_Hans);
+			mainGroup = 63B3855E81FDA09D482A9CE4664FF1;
+			productRefGroup = B4830FB87CC3A36727E3B735CB3FDD /* Assets */;
+			"projectDirPath" = "";
+			"projectRoot" = "";
+			targets = (
+				F762108CA727F0BCD961FC7467C248 /* TylerClock */,
+			);
+		};
+
+		/* Build configuration list for PBXProject "TylerClock" */
+		53A5872133411A21D80BF7879EB5F2 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7415B8212C4E42181AC5135C441A39 /* Debug */,
+				E628478A8027A1FA1190E527D43D59 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		/* Begin build file section */
+		8D0488ED65962BE1AF63E3D86AD06B /* NotificationService.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		649A3AD8A133857E238F13362EB6CE /* SpeechService.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		9B13440B6C3A014479CCC4B0E2DB28 /* TTSService.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		A998875D6615E5304E94781F518E6C /* TimerService.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		47A4485180561C688BFB02E07538AF /* TylerClockApp.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		93865BBED30926F0C2D1770349E28F /* CategoryGridView.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		A91B7C5DD4A3C7620C0D1AA9B65D71 /* CategoryItemView.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		2EC9AC38602ED499825EE5C4B45F67 /* CategoryManageView.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		0FBD31755E9760365214C0EAB49B47 /* ColorConstants.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		4AB82E0CF6C6C74142C4A08192B89C /* MainView.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		4C84DEC59B93321EC9DE63E72375FC /* ScheduledTimerView.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		E32E7FD02A1FEDA343BE1542EB5C87 /* SettingsView.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		FCF3FAEB4CEB301F93EEB8C759DFA1 /* TimerCardView.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		1D52FE4454C72A95734432B1F166A8 /* TimerDetailView.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		D993AAE64A873C944BA666641917EA /* WatchModeView.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		0E960CCC42100D72F972F886198DC0 /* Category.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		AD849459BCC7D70DE0101112213F9E /* ScheduledTimer.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		E3F789238D1F02D38A2B71C43E861F /* TimerSession.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		F3A6B46FE3E39E170114C4D91AA052 /* DatabaseService.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		5E8909B230D20E17625AF8A0F7BEA4 /* SettingsService.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+		C653D62FD583C1D3E733C9EAFE27CB /* TimerWidgetProvider.swift */ = {
+			isa = PBXBuildFile;
+			settings = {
+				"COMPILER_FLAGS" = "";
+			};
+		};
+
+		/* Begin file reference section */
+		C41AC4E586D394B5B534EADEA838BF /* Foundation.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = Foundation;
+			"path" = "Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Foundation.framework";
+			sourceTree = DEVELOPER_DIR;
+		};
+		482573028FB2A95A7C723E143BF745 /* SwiftUI.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = SwiftUI;
+			"path" = "Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SwiftUI.framework";
+			sourceTree = DEVELOPER_DIR;
+		};
+		1CC3E3615EE3A5C368102FEF0419C7 /* UserNotifications.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = UserNotifications;
+			"path" = "Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UserNotifications.framework";
+			sourceTree = DEVELOPER_DIR;
+		};
+		4AB47D93A174AB81B8B72E53762FE5 /* Speech.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = Speech;
+			"path" = "Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework";
+			sourceTree = DEVELOPER_DIR;
+		};
+		8A695FA58C8926F6B3C8E69B1C5704 /* AVFoundation.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = AVFoundation;
+			"path" = "Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVFoundation.framework";
+			sourceTree = DEVELOPER_DIR;
+		};
+		3B3F82D11E38B9AC9A7ED739F06910 /* WidgetKit.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = WidgetKit;
+			"path" = "Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WidgetKit.framework";
+			sourceTree = DEVELOPER_DIR;
+		};
+		22F91B8A23B85F126351EEDD8AA9DD /* CoreGraphics.framework */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = wrapper.framework;
+			name = CoreGraphics;
+			"path" = "Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework";
+			sourceTree = DEVELOPER_DIR;
+		};
+		798E0A809A8E2EF36F7EA72828F1A0 /* libsqlite3.tbd */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.textbased;
+			name = libsqlite3.tbd;
+			"path" = "Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/usr/lib/libsqlite3.tbd";
+			sourceTree = DEVELOPER_DIR;
+		};
+		E4FB531EF12DF3E7E05B2D30D72C1B /* Assets.xcassets */ = {
+			isa = PBXGroup;
+			"path" = Assets.xcassets;
+			"sourceTree" = "<group>";
+		};
+
+		/* Begin group section */
+		63B3855E81FDA09D482A9CE4664FF1 = {
+			isa = PBXGroup;
+			children = (
+				9A77D8E85D38B742B32E19F12491D2 /* TylerClock ,
+				F494FAE5DA631FB0AE03DD8AE0BAD9 /* TylerClockShare ,
+				AA32741EC30B97251DEFDB804D4949 /* TylerClockWidget ,
+				E4FB531EF12DF3E7E05B2D30D72C1B /* Assets.xcassets ,
+				A77103CFA7F5AFA2046947E33CCD69 /* TylerClock.app ,
+				87EB90151A4814ABFCD2CC93A633C5 /* Frameworks ,
+			);
+			"path" = TylerClock.xcodeproj;
+			"sourceTree" = "<group>";
+		};
+		9A77D8E85D38B742B32E19F12491D2 = {
+			isa = PBXGroup;
+			children = (
+				8D0488ED65962BE1AF63E3D86AD06B /* NotificationService.swift ,
+				649A3AD8A133857E238F13362EB6CE /* SpeechService.swift ,
+				9B13440B6C3A014479CCC4B0E2DB28 /* TTSService.swift ,
+				A998875D6615E5304E94781F518E6C /* TimerService.swift ,
+				47A4485180561C688BFB02E07538AF /* TylerClockApp.swift ,
+				93865BBED30926F0C2D1770349E28F /* CategoryGridView.swift ,
+				A91B7C5DD4A3C7620C0D1AA9B65D71 /* CategoryItemView.swift ,
+				2EC9AC38602ED499825EE5C4B45F67 /* CategoryManageView.swift ,
+				0FBD31755E9760365214C0EAB49B47 /* ColorConstants.swift ,
+				4AB82E0CF6C6C74142C4A08192B89C /* MainView.swift ,
+				4C84DEC59B93321EC9DE63E72375FC /* ScheduledTimerView.swift ,
+				E32E7FD02A1FEDA343BE1542EB5C87 /* SettingsView.swift ,
+				FCF3FAEB4CEB301F93EEB8C759DFA1 /* TimerCardView.swift ,
+				1D52FE4454C72A95734432B1F166A8 /* TimerDetailView.swift ,
+				D993AAE64A873C944BA666641917EA /* WatchModeView.swift ,
+			);
+			"path" = TylerClock;
+			"sourceTree" = "<group>";
+		};
+		F494FAE5DA631FB0AE03DD8AE0BAD9 = {
+			isa = PBXGroup;
+			children = (
+				0E960CCC42100D72F972F886198DC0 /* Category.swift ,
+				AD849459BCC7D70DE0101112213F9E /* ScheduledTimer.swift ,
+				E3F789238D1F02D38A2B71C43E861F /* TimerSession.swift ,
+				F3A6B46FE3E39E170114C4D91AA052 /* DatabaseService.swift ,
+				5E8909B230D20E17625AF8A0F7BEA4 /* SettingsService.swift ,
+			);
+			"path" = TylerClockShare;
+			"sourceTree" = "<group>";
+		};
+		AA32741EC30B97251DEFDB804D4949 = {
+			isa = PBXGroup;
+			children = (
+				C653D62FD583C1D3E733C9EAFE27CB /* TimerWidgetProvider.swift ,
+			);
+			"path" = TylerClockWidget;
+			"sourceTree" = "<group>";
+		};
+		B4830FB87CC3A36727E3B735CB3FDD = {
+			isa = PBXGroup;
+			children = (
+				E4FB531EF12DF3E7E05B2D30D72C1B /* Assets.xcassets ,
+			);
+			"path" = Assets.xcassets;
+			"sourceTree" = "<group>";
+		};
+		87EB90151A4814ABFCD2CC93A633C5 = {
+			isa = PBXGroup;
+			children = (
+				C41AC4E586D394B5B534EADEA838BF /* Foundation.framework ,
+				482573028FB2A95A7C723E143BF745 /* SwiftUI.framework ,
+				1CC3E3615EE3A5C368102FEF0419C7 /* UserNotifications.framework ,
+				4AB47D93A174AB81B8B72E53762FE5 /* Speech.framework ,
+				8A695FA58C8926F6B3C8E69B1C5704 /* AVFoundation.framework ,
+				3B3F82D11E38B9AC9A7ED739F06910 /* WidgetKit.framework ,
+				22F91B8A23B85F126351EEDD8AA9DD /* CoreGraphics.framework ,
+				798E0A809A8E2EF36F7EA72828F1A0 /* libsqlite3.tbd ,
+			);
+			name = Frameworks;
+			"sourceTree" = "<group>";
+		};
+
+		/* Begin product reference */
+		A77103CFA7F5AFA2046947E33CCD69 = {
+			isa = PBXReferenceProxy;
+			dstPath = TylerClock.app;
+			remoteRef = 93D08F35A79F768537ED08752B47A3;
+			path = TylerClock;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+
+		/* Begin target */
+		F762108CA727F0BCD961FC7467C248 /* TylerClock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4F79FB3347E0B254DFB91B45F64EBF /* Build configuration list for PBXNativeTarget "TylerClock" */;
+			buildPhases = (
+				0F771B9C86157476D0AD02186C9758 /* Sources */,
+				ABAB0B86BE4ACABCF2944826C22033 /* Frameworks */,
+				15144792C9CE215FD083BE6D05879D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TylerClock;
+			productRef = A77103CFA7F5AFA2046947E33CCD69;
+			"productType" = "com.apple.product-type.application";
+			package =;
+		};
+
+		/* Begin build phases */
+		0F771B9C86157476D0AD02186C9758 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D0488ED65962BE1AF63E3D86AD06B /* NotificationService.swift ,
+				649A3AD8A133857E238F13362EB6CE /* SpeechService.swift ,
+				9B13440B6C3A014479CCC4B0E2DB28 /* TTSService.swift ,
+				A998875D6615E5304E94781F518E6C /* TimerService.swift ,
+				47A4485180561C688BFB02E07538AF /* TylerClockApp.swift ,
+				93865BBED30926F0C2D1770349E28F /* CategoryGridView.swift ,
+				A91B7C5DD4A3C7620C0D1AA9B65D71 /* CategoryItemView.swift ,
+				2EC9AC38602ED499825EE5C4B45F67 /* CategoryManageView.swift ,
+				0FBD31755E9760365214C0EAB49B47 /* ColorConstants.swift ,
+				4AB82E0CF6C6C74142C4A08192B89C /* MainView.swift ,
+				4C84DEC59B93321EC9DE63E72375FC /* ScheduledTimerView.swift ,
+				E32E7FD02A1FEDA343BE1542EB5C87 /* SettingsView.swift ,
+				FCF3FAEB4CEB301F93EEB8C759DFA1 /* TimerCardView.swift ,
+				1D52FE4454C72A95734432B1F166A8 /* TimerDetailView.swift ,
+				D993AAE64A873C944BA666641917EA /* WatchModeView.swift ,
+				0E960CCC42100D72F972F886198DC0 /* Category.swift ,
+				AD849459BCC7D70DE0101112213F9E /* ScheduledTimer.swift ,
+				E3F789238D1F02D38A2B71C43E861F /* TimerSession.swift ,
+				F3A6B46FE3E39E170114C4D91AA052 /* DatabaseService.swift ,
+				5E8909B230D20E17625AF8A0F7BEA4 /* SettingsService.swift ,
+				C653D62FD583C1D3E733C9EAFE27CB /* TimerWidgetProvider.swift ,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ABAB0B86BE4ACABCF2944826C22033 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C41AC4E586D394B5B534EADEA838BF /* Foundation.framework ,
+				482573028FB2A95A7C723E143BF745 /* SwiftUI.framework ,
+				1CC3E3615EE3A5C368102FEF0419C7 /* UserNotifications.framework ,
+				4AB47D93A174AB81B8B72E53762FE5 /* Speech.framework ,
+				8A695FA58C8926F6B3C8E69B1C5704 /* AVFoundation.framework ,
+				3B3F82D11E38B9AC9A7ED739F06910 /* WidgetKit.framework ,
+				22F91B8A23B85F126351EEDD8AA9DD /* CoreGraphics.framework ,
+				798E0A809A8E2EF36F7EA72828F1A0 /* libsqlite3.tbd ,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		15144792C9CE215FD083BE6D05879D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		/* Begin XCBuildConfiguration */
+		7415B8212C4E42181AC5135C441A39 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_NS_ASSERTIONS = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				"SWIFT_OPTIMIZATION_LEVEL" = "-Onone";
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+			};
+			name = Debug;
+		};
+		E628478A8027A1FA1190E527D43D59 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				"DEBUG_INFORMATION_FORMAT" = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_STRICT_OPTIONAL_WRAPPING = 1;
+				"TARGETED_DEVICE_FAMILY" = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4F79FB3347E0B254DFB91B45F64EBF = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7415B8212C4E42181AC5135C441A39 /* Debug */,
+				E628478A8027A1FA1190E527D43D59 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	}
+	conflicts = {};
+	mainGroup = 63B3855E81FDA09D482A9CE4664FF1;
+	productRefGroup = B4830FB87CC3A36727E3B735CB3FDD;
+	"projectDirPath" = "";
+	"projectRoot" = "";
+	targets = (
+		F762108CA727F0BCD961FC7467C248 /* TylerClock */,
+	)
+}
